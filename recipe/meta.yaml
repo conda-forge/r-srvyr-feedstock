@@ -3,7 +3,7 @@
 
 package:
   name: r-srvyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ed3b42c71cf93f5091b4db9c4da1eddf0860d6351025db6bbb7092ca9818f86a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
